@@ -1,0 +1,1638 @@
+{
+  "pool_size": 162,
+  "excluded": 39,
+  "tiers": {
+    "A2_亻革家蜡染（族属待识别·单列）": 20,
+    "C_其他族属/未标明": 5,
+    "A1_苗族蜡染核心": 125,
+    "B_苗族相邻实物（非蜡染）": 12
+  },
+  "ethnics": {
+    "亻革家": 20,
+    "西家": 1,
+    "苗族": 137,
+    "未标明": 4
+  },
+  "items": [
+    {
+      "id": "mu_001",
+      "local_path": "hd_museum/mu_001.jpg",
+      "title": "当代贵州黄平亻革家蜡染织布用蜂蜡",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "蜂蜡",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_002",
+      "local_path": "hd_museum/mu_002.jpg",
+      "title": "当代贵州黄平亻革家蜡染刺绣右衽童衣",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_003",
+      "local_path": "hd_museum/mu_003.jpg",
+      "title": "当代贵州黄平亻革家蜡染流苏童帽",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_004",
+      "local_path": "hd_museum/mu_004.jpg",
+      "title": "当代贵州黄平亻革家蜡染刺绣围腰",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_005",
+      "local_path": "hd_museum/mu_005.jpg",
+      "title": "当代贵州黄平亻革家蜡染百褶裙",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_006",
+      "local_path": "hd_museum/mu_006.jpg",
+      "title": "当代贵州黄平亻革家蜡染刺绣黑布背搭",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_007",
+      "local_path": "hd_museum/mu_007.jpg",
+      "title": "当代贵州黄平亻革家蜡染刺绣几何纹黑布女上衣",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_008",
+      "local_path": "hd_museum/mu_008.jpg",
+      "title": "当代贵州黄平亻革家蜡染红缨少女帽",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_010",
+      "local_path": "hd_museum/mu_010.jpg",
+      "title": "当代凯里龙场亻革家蜡染平绣云纹绣片",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_012",
+      "local_path": "hd_museum/mu_012.jpg",
+      "title": "当代凯里龙场亻革家蜡染右衽男长衫",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_013",
+      "local_path": "hd_museum/mu_013.jpg",
+      "title": "当代贵州黄平亻革家蜡染右衽女童衣",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_014",
+      "local_path": "hd_museum/mu_014.jpg",
+      "title": "当代贵州黄平亻革家蜡染太阳纹胸围腰",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_015",
+      "local_path": "hd_museum/mu_015.jpg",
+      "title": "当代贵州黄平亻革家青布蜡染贯首衣",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_016",
+      "local_path": "hd_museum/mu_016.jpg",
+      "title": "当代贵州黄平亻革家青布蜡染缀红布块百褶裙",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_017",
+      "local_path": "hd_museum/mu_017.jpg",
+      "title": "当代贵州黄平亻革家蜡染太阳纹刺绣对襟女上衣",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_018",
+      "local_path": "hd_museum/mu_018.jpg",
+      "title": "当代贵州凯里西家蜡染缀布贴刺绣百褶裙",
+      "tier": "C_其他族属/未标明",
+      "ethnic_verified": "西家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_019",
+      "local_path": "hd_museum/mu_019.jpg",
+      "title": "当代贵州黄平亻革家蜡染男长裤",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_020",
+      "local_path": "hd_museum/mu_020.jpg",
+      "title": "当代贵州黄平亻革家蜡染太阳纹假围腰右衽男上衣??",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_021",
+      "local_path": "hd_museum/mu_021.jpg",
+      "title": "当代贵州黄平亻革家蜡染花纹头帕??",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_022",
+      "local_path": "hd_museum/mu_022.jpg",
+      "title": "当代贵州黄平亻革家蓝布蜡染缀红布块百褶裙",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_023",
+      "local_path": "hd_museum/mu_023.jpg",
+      "title": "当代贵州黄平亻革家蜡染太阳纹右衽长袖女上衣",
+      "tier": "A2_亻革家蜡染（族属待识别·单列）",
+      "ethnic_verified": "亻革家",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_024",
+      "local_path": "hd_museum/mu_024.jpg",
+      "title": "当代广西隆林苗族蜡染挑花百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "麻、棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_025",
+      "local_path": "hd_museum/mu_025.jpg",
+      "title": "当代从江宰便苗族亮布蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_026",
+      "local_path": "hd_museum/mu_026.jpg",
+      "title": "当代从江宰便苗族亮布蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_027",
+      "local_path": "hd_museum/mu_027.jpg",
+      "title": "当代贵州乌当苗族蓝底蜡染挑花几何纹贯首衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_028",
+      "local_path": "hd_museum/mu_028.jpg",
+      "title": "当代贵州黔西铁石苗族蜡染布贴百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_029",
+      "local_path": "hd_museum/mu_029.jpg",
+      "title": "当代贵州黔西红林苗族蜡染挑花几何纹流苏腰带",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "mu_030",
+      "local_path": "hd_museum/mu_030.jpg",
+      "title": "当代贵州黔西红林苗族蜡染挑花百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）藏品检索库"
+    },
+    {
+      "id": "hd_pdf_04_01",
+      "local_path": "hd_pdf/pdf_04_01.png",
+      "title": "Figure 4. Butterfly pattern",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "",
+      "material": "",
+      "institution": "设计（汉斯出版社开放获取）"
+    },
+    {
+      "id": "hd_pdf_18_02",
+      "local_path": "hd_pdf/pdf_18_02.png",
+      "title": "Figure 2. Miao pattern sample collection",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "",
+      "material": "",
+      "institution": "设计（汉斯出版社开放获取）"
+    },
+    {
+      "id": "mu_031",
+      "local_path": "hd_museum/mu_031.jpg",
+      "title": "彝族蜡染蝙蝠衣",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_032",
+      "local_path": "hd_museum/mu_032.jpg",
+      "title": "安顺苗族女装",
+      "tier": "C_其他族属/未标明",
+      "ethnic_verified": "未标明",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_034",
+      "local_path": "hd_museum/mu_034.jpg",
+      "title": "贵州丹寨雅灰苗族女装",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_035",
+      "local_path": "hd_museum/mu_035.jpg",
+      "title": "剑河苗族锡绣女装",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_036",
+      "local_path": "hd_museum/mu_036.jpg",
+      "title": "西江苗族绉绣蝴蝶纹绣片",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_037",
+      "local_path": "hd_museum/mu_037.jpg",
+      "title": "织金苗族绞绣菊花纹背带",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_038",
+      "local_path": "hd_museum/mu_038.jpg",
+      "title": "台拱苗族辫绣双龙纹绣片",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_039",
+      "local_path": "hd_museum/mu_039.jpg",
+      "title": "贵州乌当卡堡苗族女盛装",
+      "tier": "C_其他族属/未标明",
+      "ethnic_verified": "未标明",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_040",
+      "local_path": "hd_museum/mu_040.jpg",
+      "title": "贵州平坝羊昌苗族中老年妇女盛装",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_041",
+      "local_path": "hd_museum/mu_041.jpg",
+      "title": "织金阿弓苗族女盛装",
+      "tier": "C_其他族属/未标明",
+      "ethnic_verified": "未标明",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_042",
+      "local_path": "hd_museum/mu_042.jpg",
+      "title": "贵州安顺苗族藤甲衣",
+      "tier": "C_其他族属/未标明",
+      "ethnic_verified": "未标明",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_043",
+      "local_path": "hd_museum/mu_043.jpg",
+      "title": "施洞苗族围腰绣片",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_044",
+      "local_path": "hd_museum/mu_044.jpg",
+      "title": "施洞苗族衣服绣片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_046",
+      "local_path": "hd_museum/mu_046.jpg",
+      "title": "榕江苗族背带绣片",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_047",
+      "local_path": "hd_museum/mu_047.jpg",
+      "title": "丹寨苗族围腰绣片",
+      "tier": "B_苗族相邻实物（非蜡染）",
+      "ethnic_verified": "苗族",
+      "era": "民国",
+      "material": "棉、牛皮、铁",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mu_048",
+      "local_path": "hd_museum/mu_048.jpg",
+      "title": "剑河苗族围腰绣片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆（贵州民族文化宫）"
+    },
+    {
+      "id": "mum_012954",
+      "local_path": "hd_museum_miao/mu2_12954.jpg",
+      "title": "当代广西隆林苗族蜡染挑花百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "麻、棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012939",
+      "local_path": "hd_museum_miao/mu2_12939.jpg",
+      "title": "当代从江宰便苗族亮布蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012874",
+      "local_path": "hd_museum_miao/mu2_12874.jpg",
+      "title": "当代贵州乌当苗族蓝底蜡染挑花几何纹贯首衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012843",
+      "local_path": "hd_museum_miao/mu2_12843.jpg",
+      "title": "当代贵州黔西铁石苗族蜡染布贴百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012839",
+      "local_path": "hd_museum_miao/mu2_12839.jpg",
+      "title": "当代贵州黔西红林苗族蜡染挑花几何纹流苏腰带",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012837",
+      "local_path": "hd_museum_miao/mu2_12837.jpg",
+      "title": "当代贵州黔西红林苗族蜡染挑花百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012836",
+      "local_path": "hd_museum_miao/mu2_12836.jpg",
+      "title": "当代贵州黔西红林苗族蜡染挑花几何纹右衽女上衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012831",
+      "local_path": "hd_museum_miao/mu2_12831.jpg",
+      "title": "当代贵州黔西红林苗族蜡染挑花幅裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012805",
+      "local_path": "hd_museum_miao/mu2_12805.jpg",
+      "title": "当代贵州望谟乐旺苗族蜡染百褶花裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012348",
+      "local_path": "hd_museum_miao/mu2_12348.jpg",
+      "title": "当代遵义汇川苗族蜡染伞裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012340",
+      "local_path": "hd_museum_miao/mu2_12340.jpg",
+      "title": "当代遵义苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、麻、化纤",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012329",
+      "local_path": "hd_museum_miao/mu2_12329.jpg",
+      "title": "当代遵义苗族挑花蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、化纤",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012213",
+      "local_path": "hd_museum_miao/mu2_12213.jpg",
+      "title": "当代习水桑木苗族蜡染挑花百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012060",
+      "local_path": "hd_museum_miao/mu2_12060.jpg",
+      "title": "当代榕江平永苗族女盛装蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012054",
+      "local_path": "hd_museum_miao/mu2_12054.jpg",
+      "title": "当代安顺苗族蜡染开襟女上衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012053",
+      "local_path": "hd_museum_miao/mu2_12053.jpg",
+      "title": "当代毕节苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012052",
+      "local_path": "hd_museum_miao/mu2_12052.jpg",
+      "title": "当代毕节苗族刺绣蜡染开襟女长衫",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012028",
+      "local_path": "hd_museum_miao/mu2_12028.jpg",
+      "title": "当代榕江加鸠苗族女盛装蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012027",
+      "local_path": "hd_museum_miao/mu2_12027.jpg",
+      "title": "当代榕江加鸠苗族女盛装蜡染肚兜",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012024",
+      "local_path": "hd_museum_miao/mu2_12024.jpg",
+      "title": "当代黔东南丹寨月亮山苗族女盛装蜡染左衽上衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_012009",
+      "local_path": "hd_museum_miao/mu2_12009.jpg",
+      "title": "当代松桃苗族蜡染蝶花纹被面",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011869",
+      "local_path": "hd_museum_miao/mu2_11869.jpg",
+      "title": "当代三都巫不苗族鱼纹几何纹蜡染老年女式前围兜",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011865",
+      "local_path": "hd_museum_miao/mu2_11865.jpg",
+      "title": "当代三都苗族蜡染女式头帕",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011814",
+      "local_path": "hd_museum_miao/mu2_11814.jpg",
+      "title": "当代贵定苗族蜡染老年百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011811",
+      "local_path": "hd_museum_miao/mu2_11811.jpg",
+      "title": "当代贵定苗族花纹蜡染老年女式头帕",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011800",
+      "local_path": "hd_museum_miao/mu2_11800.jpg",
+      "title": "当代贵定苗族长衫龙表演蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011797",
+      "local_path": "hd_museum_miao/mu2_11797.jpg",
+      "title": "当代贵定苗族长衫龙表演花纹蜡染头帕",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011794",
+      "local_path": "hd_museum_miao/mu2_11794.jpg",
+      "title": "当代贵定沿山苗族坐花场蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011789",
+      "local_path": "hd_museum_miao/mu2_11789.jpg",
+      "title": "当代贵定沿山苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011750",
+      "local_path": "hd_museum_miao/mu2_11750.jpg",
+      "title": "当代贵定苗族贴布绣蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011537",
+      "local_path": "hd_museum_miao/mu2_11537.jpg",
+      "title": "当代云南文山苗族手绘几何纹蜡染布",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "麻",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_011534",
+      "local_path": "hd_museum_miao/mu2_11534.jpg",
+      "title": "当代云南文山苗族挑花蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、麻",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_010905",
+      "local_path": "hd_museum_miao/mu2_10905.jpg",
+      "title": "当代织金苗族彩色蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_010681",
+      "local_path": "hd_museum_miao/mu2_10681.jpg",
+      "title": "当代摆金苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_010656",
+      "local_path": "hd_museum_miao/mu2_10656.jpg",
+      "title": "当代大方苗族女蜡染挑花百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_010652",
+      "local_path": "hd_museum_miao/mu2_10652.jpg",
+      "title": "当代贵定苗族女蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_010651",
+      "local_path": "hd_museum_miao/mu2_10651.jpg",
+      "title": "当代贵定苗族女蜡染头巾",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_010647",
+      "local_path": "hd_museum_miao/mu2_10647.jpg",
+      "title": "当代宰便苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_010632",
+      "local_path": "hd_museum_miao/mu2_10632.jpg",
+      "title": "当代毕节苗族蜡染刺绣花百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉、丝",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_010347",
+      "local_path": "hd_museum_miao/mu2_10347.jpg",
+      "title": "当代岜沙苗族亮布蜡染百褶中老年女裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008466",
+      "local_path": "hd_museum_miao/mu2_8466.jpg",
+      "title": "当代丹寨苗族八卦图蜡染被面",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008445",
+      "local_path": "hd_museum_miao/mu2_8445.jpg",
+      "title": "当代榕江平永苗族蜡染亮布百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008444",
+      "local_path": "hd_museum_miao/mu2_8444.jpg",
+      "title": "当代榕江平永苗族蜡染平绣花纹胸兜",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008433",
+      "local_path": "hd_museum_miao/mu2_8433.jpg",
+      "title": "当代广西南丹苗族靛蓝布蜡染挑花百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008432",
+      "local_path": "hd_museum_miao/mu2_8432.jpg",
+      "title": "当代广西南丹苗族蜡染挑花贯首衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008342",
+      "local_path": "hd_museum_miao/mu2_8342.jpg",
+      "title": "当代平塘苗族蜡染腰带",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008255",
+      "local_path": "hd_museum_miao/mu2_8255.jpg",
+      "title": "当代贵定苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008253",
+      "local_path": "hd_museum_miao/mu2_8253.jpg",
+      "title": "当代贵定苗族蜡染蝴蝶纹头帕",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008168",
+      "local_path": "hd_museum_miao/mu2_8168.jpg",
+      "title": "当代罗甸苗族蜡染刺绣百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008109",
+      "local_path": "hd_museum_miao/mu2_8109.jpg",
+      "title": "当代黑石头寨式苗族彩色蜡染对襟衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_008063",
+      "local_path": "hd_museum_miao/mu2_8063.jpg",
+      "title": "当代海南苗族蜡染围裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007920",
+      "local_path": "hd_museum_miao/mu2_7920.jpg",
+      "title": "当代三穗寨头苗族蜡染头帕",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "21世纪初",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007894",
+      "local_path": "hd_museum_miao/mu2_7894.jpg",
+      "title": "当代赫章苗族蓝白纹蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "20世纪70年代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007860",
+      "local_path": "hd_museum_miao/mu2_7860.jpg",
+      "title": "当代雷山苗族金鱼纹蜡染流苏门帘",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007858",
+      "local_path": "hd_museum_miao/mu2_7858.jpg",
+      "title": "当代雷山苗族花鸟纹蜡染桌布",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007857",
+      "local_path": "hd_museum_miao/mu2_7857.jpg",
+      "title": "当代雷山苗族蜡染凤鸟纹条帆",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007847",
+      "local_path": "hd_museum_miao/mu2_7847.jpg",
+      "title": "当代安顺苗族拼布蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007843",
+      "local_path": "hd_museum_miao/mu2_7843.jpg",
+      "title": "当代广西隆林苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007838",
+      "local_path": "hd_museum_miao/mu2_7838.jpg",
+      "title": "当代贵阳乌当苗族蜡染百褶围裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007830",
+      "local_path": "hd_museum_miao/mu2_7830.jpg",
+      "title": "当代贵州赤水苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007826",
+      "local_path": "hd_museum_miao/mu2_7826.jpg",
+      "title": "当代重庆苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007695",
+      "local_path": "hd_museum_miao/mu2_7695.jpg",
+      "title": "当代榕江苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007685",
+      "local_path": "hd_museum_miao/mu2_7685.jpg",
+      "title": "当代印江苗族麒麟纹蜡染床单",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007650",
+      "local_path": "hd_museum_miao/mu2_7650.jpg",
+      "title": "当代水城苗族蜡染卷草纹背带",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007547",
+      "local_path": "hd_museum_miao/mu2_7547.jpg",
+      "title": "当代云南昭通苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007419",
+      "local_path": "hd_museum_miao/mu2_7419.jpg",
+      "title": "当代榕江苗族蜡染万字纹百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007412",
+      "local_path": "hd_museum_miao/mu2_7412.jpg",
+      "title": "当代六枝苗族蜡染百褶长裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007411",
+      "local_path": "hd_museum_miao/mu2_7411.jpg",
+      "title": "当代六枝苗族蜡染贯首大领衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007397",
+      "local_path": "hd_museum_miao/mu2_7397.jpg",
+      "title": "当代惠水苗族蜡染花鸟纹被面",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007338",
+      "local_path": "hd_museum_miao/mu2_7338.jpg",
+      "title": "当代普定苗族蜡染百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007305",
+      "local_path": "hd_museum_miao/mu2_7305.jpg",
+      "title": "当代贵阳乌当苗族蜡染挑花百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "20世纪90年代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007045",
+      "local_path": "hd_museum_miao/mu2_7045.jpg",
+      "title": "当代六枝苗族蜡染几何纹百褶长裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007044",
+      "local_path": "hd_museum_miao/mu2_7044.jpg",
+      "title": "当地六枝苗族蜡染如意纹贯首衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007038",
+      "local_path": "hd_museum_miao/mu2_7038.jpg",
+      "title": "当代惠水苗族蜡染凤鸟纹被面",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007026",
+      "local_path": "hd_museum_miao/mu2_7026.jpg",
+      "title": "当代惠水苗族蜡染凤纹被面",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_007003",
+      "local_path": "hd_museum_miao/mu2_7003.jpg",
+      "title": "当代安顺苗族蜡染蝶凤纹背带",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006966",
+      "local_path": "hd_museum_miao/mu2_6966.jpg",
+      "title": "当代遵义苗族蜡染平绣花纹百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006960",
+      "local_path": "hd_museum_miao/mu2_6960.jpg",
+      "title": "当代黔西苗族蜡染几何纹裙片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006925",
+      "local_path": "hd_museum_miao/mu2_6925.jpg",
+      "title": "当代黔西苗族蜡染几何纹背带片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006924",
+      "local_path": "hd_museum_miao/mu2_6924.jpg",
+      "title": "当代黔西苗族彩色蜡染几何纹背带片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006901",
+      "local_path": "hd_museum_miao/mu2_6901.jpg",
+      "title": "六枝苗族蜡染挑花八角花纹贯首衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006895",
+      "local_path": "hd_museum_miao/mu2_6895.jpg",
+      "title": "织金苗族蜡染铜钱纹百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006852",
+      "local_path": "hd_museum_miao/mu2_6852.jpg",
+      "title": "当代望谟苗族蜡染布贴几何纹百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006847",
+      "local_path": "hd_museum_miao/mu2_6847.jpg",
+      "title": "当代云南楚雄苗族蜡染几何纹百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006821",
+      "local_path": "hd_museum_miao/mu2_6821.jpg",
+      "title": "当代织金苗族蜡染花纹衣袖花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006798",
+      "local_path": "hd_museum_miao/mu2_6798.jpg",
+      "title": "当代织金苗族蜡染几何纹衣袖花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006797",
+      "local_path": "hd_museum_miao/mu2_6797.jpg",
+      "title": "当代织金苗族蜡染如意纹衣袖花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006721",
+      "local_path": "hd_museum_miao/mu2_6721.jpg",
+      "title": "当代织金苗族蜡染鱼纹衣袖花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006708",
+      "local_path": "hd_museum_miao/mu2_6708.jpg",
+      "title": "当代织金苗族彩色蜡染鱼纹衣袖花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006707",
+      "local_path": "hd_museum_miao/mu2_6707.jpg",
+      "title": "当代织金苗族彩色蜡染鸟纹衣袖花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006706",
+      "local_path": "hd_museum_miao/mu2_6706.jpg",
+      "title": "当代织金苗族彩色蜡染卷草纹衣袖花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006702",
+      "local_path": "hd_museum_miao/mu2_6702.jpg",
+      "title": "当代织金苗族蜡染蝴蝶纹衣袖花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006700",
+      "local_path": "hd_museum_miao/mu2_6700.jpg",
+      "title": "当代织金苗族蜡染如意纹背扇花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006691",
+      "local_path": "hd_museum_miao/mu2_6691.jpg",
+      "title": "当代织金苗族蜡染几何纹背扇花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006676",
+      "local_path": "hd_museum_miao/mu2_6676.jpg",
+      "title": "当代织金苗族蜡染“喜”字凤纹背扇花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006647",
+      "local_path": "hd_museum_miao/mu2_6647.jpg",
+      "title": "当代织金苗族蜡染卷草纹围腰片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006646",
+      "local_path": "hd_museum_miao/mu2_6646.jpg",
+      "title": "当代织金苗族蜡染如意纹围腰片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006644",
+      "local_path": "hd_museum_miao/mu2_6644.jpg",
+      "title": "当代织金苗族蜡染如意纹围腰",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006643",
+      "local_path": "hd_museum_miao/mu2_6643.jpg",
+      "title": "当代织金苗族蜡染如意纹衣脚花片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006639",
+      "local_path": "hd_museum_miao/mu2_6639.jpg",
+      "title": "当代织金苗族蜡染八角花纹衣角花片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006637",
+      "local_path": "hd_museum_miao/mu2_6637.jpg",
+      "title": "当代织金苗族蜡染几何纹衣脚花片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006630",
+      "local_path": "hd_museum_miao/mu2_6630.jpg",
+      "title": "当代织金苗族蜡染鱼纹背带片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006629",
+      "local_path": "hd_museum_miao/mu2_6629.jpg",
+      "title": "当代织金苗族蜡染植物纹背带",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006628",
+      "local_path": "hd_museum_miao/mu2_6628.jpg",
+      "title": "当代织金苗族蜡染几何纹背带",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006627",
+      "local_path": "hd_museum_miao/mu2_6627.jpg",
+      "title": "当代织金苗族蜡染如意纹背带片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006626",
+      "local_path": "hd_museum_miao/mu2_6626.jpg",
+      "title": "当代织金苗族蜡染花纹背带片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006623",
+      "local_path": "hd_museum_miao/mu2_6623.jpg",
+      "title": "当代织金苗族蜡染如意云纹背带片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006622",
+      "local_path": "hd_museum_miao/mu2_6622.jpg",
+      "title": "当代织金苗族蜡染如意卷草纹背带片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006581",
+      "local_path": "hd_museum_miao/mu2_6581.jpg",
+      "title": "当代贵定苗族蜡染几何纹百褶裙",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006580",
+      "local_path": "hd_museum_miao/mu2_6580.jpg",
+      "title": "当代六枝苗族蜡染平绣几何纹对襟衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006579",
+      "local_path": "hd_museum_miao/mu2_6579.jpg",
+      "title": "当代六枝苗族彩色蜡染挑花对襟衣",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006578",
+      "local_path": "hd_museum_miao/mu2_6578.jpg",
+      "title": "当代织金苗族蜡染几何纹衣襟花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006566",
+      "local_path": "hd_museum_miao/mu2_6566.jpg",
+      "title": "当代织金苗族蜡染花卉纹衣袖花",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006554",
+      "local_path": "hd_museum_miao/mu2_6554.jpg",
+      "title": "当代黄平苗族蜡染双凤纹被面",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006550",
+      "local_path": "hd_museum_miao/mu2_6550.jpg",
+      "title": "当代黔西苗族蜡染花纹衣绣片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    },
+    {
+      "id": "mum_006549",
+      "local_path": "hd_museum_miao/mu2_6549.jpg",
+      "title": "当代六枝苗族蜡染几何纹衣裙片",
+      "tier": "A1_苗族蜡染核心",
+      "ethnic_verified": "苗族",
+      "era": "当代",
+      "material": "棉",
+      "institution": "贵州省民族博物馆"
+    }
+  ]
+}
